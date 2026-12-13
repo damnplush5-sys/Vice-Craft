@@ -13,8 +13,9 @@
 <section class="section" id="admin"><div class="section-head"><div><div class="eyebrow">05 / Server management</div><h2>Admin Login & Dashboard</h2></div><span class="pill">Admin access only</span></div><div class="card"><p class="muted">Admins can see all registered players, rent records, role applications and properties. Open Role Applications to review submissions from players.</p><div id="adminGate" class="card"><p class="muted">Owner access. Enter the private admin password to open the dashboard.</p><form id="adminLoginForm"><label>Admin password</label><input name="password" type="password" required autocomplete="current-password"><button class="btn" style="margin-top:14px">ADMIN LOGIN</button></form><p id="adminLoginMsg" class="msg"></p></div><div id="adminPanel" class="hidden"><div class="tabs"><button class="btn secondary active" data-tab="applications">Role Applications</button><button class="btn secondary" data-tab="rentals">Rent & Reminders</button></div><div id="tabContent"></div></div></div></section>
 </div></main><footer>VICE CRAFT · OFFICIAL SERVER PORTAL · COMMUNITY FIRST</footer>
 <script>
-const SUPABASE_URL='PASTE_YOUR_SUPABASE_PROJECT_URL_HERE';
-const SUPABASE_ANON_KEY='PASTE_YOUR_SUPABASE_ANON_KEY_HERE';
+const SUPABASE_URL = "https://gltawjgdvwielyodeuwt.supabase.co";
+
+const SUPABASE_ANON_KEY = "YOUR_PUBLISHABLE_KEY_HERE";
 const ADMIN_LOGIN_FUNCTION='admin-login';
 const configured=SUPABASE_URL.startsWith('https://')&&!SUPABASE_URL.includes('PASTE_')&&!SUPABASE_ANON_KEY.includes('PASTE_');
 const $=s=>document.querySelector(s);let db=null,user=null,profile=null,adminTab='applications';
